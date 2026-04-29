@@ -1,10 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { db } from '@/lib/db'
+import { searchVerses } from '@/lib/bible-data'
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams
   const query = searchParams.get('q')
-  const versionId = searchParams.get('versionId')
   const limit = parseInt(searchParams.get('limit') || '50')
 
   try {
@@ -15,31 +14,12 @@ export async function GET(request: NextRequest) {
       )
     }
 
-    const where: any = {
-      text: {
-        contains: query,
-        mode: 'insensitive',
-      },
-    }
-
-    if (versionId) {
-      where.versionId = versionId
-    }
-
-    const verses = await db.verse.findMany({
-      where,
-      include: {
-        book: true,
-        chapter: true,
-        version: true,
-      },
-      take: limit,
-    })
+    const results = searchVerses(query).slice(0, limit)
 
     return NextResponse.json({
       query,
-      results: verses,
-      count: verses.length,
+      results,
+      count: results.length,
     })
   } catch (error) {
     console.error('Error searching verses:', error)

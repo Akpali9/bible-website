@@ -1,32 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { db } from '@/lib/db'
+import { getChapters } from '@/lib/bible-data'
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams
   const bookId = searchParams.get('bookId')
-  const versionId = searchParams.get('versionId')
 
   try {
-    if (!bookId || !versionId) {
+    if (!bookId) {
       return NextResponse.json(
-        { error: 'bookId and versionId are required' },
+        { error: 'bookId is required' },
         { status: 400 }
       )
     }
 
-    const chapters = await db.chapter.findMany({
-      where: {
-        bookId,
-        versionId,
-      },
-      include: {
-        _count: {
-          select: { verses: true },
-        },
-      },
-      orderBy: { chapterNumber: 'asc' },
-    })
-
+    const chapters = getChapters(bookId)
     return NextResponse.json(chapters)
   } catch (error) {
     console.error('Error fetching chapters:', error)

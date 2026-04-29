@@ -1,12 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { db } from '@/lib/db'
+import { languages } from '@/lib/bible-data'
 
 export async function GET(request: NextRequest) {
   try {
-    const languages = await db.language.findMany({
-      orderBy: { name: 'asc' },
-    })
-
     return NextResponse.json(languages)
   } catch (error) {
     console.error('Error fetching languages:', error)

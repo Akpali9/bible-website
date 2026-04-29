@@ -1,26 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { db } from '@/lib/db'
+import { getVersions } from '@/lib/bible-data'
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams
-  const languageCode = searchParams.get('language')
-  const type = searchParams.get('type')
+  const language = searchParams.get('language')
 
   try {
-    const where: any = {}
-    if (languageCode) where.languageCode = languageCode
-    if (type) where.type = type
-
-    const versions = await db.bibleVersion.findMany({
-      where,
-      include: {
-        language: true,
-        _count: {
-          select: { books: true, verses: true },
-        },
-      },
-    })
-
+    const versions = getVersions(language || undefined)
     return NextResponse.json(versions)
   } catch (error) {
     console.error('Error fetching versions:', error)
