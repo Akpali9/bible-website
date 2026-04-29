@@ -4,10 +4,12 @@ import { fetchPublicDomainBibles, checkBibleAPIHealth } from '@/lib/fetch-real-b
 
 export async function POST(request: NextRequest) {
   try {
+    const body = await request.json().catch(() => ({}))
+    const force = (body as any).force === true
     const store = getDataStore()
 
-    // Check if data is already populated
-    if (store.verses.length > 0) {
+    // Check if data is already populated (skip if force=true)
+    if (!force && store.verses.length > 0) {
       return NextResponse.json({
         success: true,
         message: 'Database already populated',
