@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { searchVerses } from '@/lib/bible-data'
+import { getDataStore, searchVerses } from '@/lib/data-store'
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams
@@ -14,7 +14,12 @@ export async function GET(request: NextRequest) {
       )
     }
 
-    const results = searchVerses(query).slice(0, limit)
+    let results = searchVerses(query).slice(0, limit)
+
+    // If no results from persistent store, use fallback search
+    if (results.length === 0) {
+      results = fallbackSearch(query).slice(0, limit)
+    }
 
     return NextResponse.json({
       query,
@@ -28,4 +33,33 @@ export async function GET(request: NextRequest) {
       { status: 500 }
     )
   }
+}
+
+function fallbackSearch(query: string) {
+  // Fallback search for sample verses
+  const sampleResults = [
+    {
+      id: 'gen-1-1',
+      versionId: '1',
+      bookId: '1-Gen',
+      chapterId: '1-Gen-1',
+      verseNumber: 1,
+      text: 'In the beginning God created the heaven and the earth.',
+      book: 'Genesis',
+      chapter: 1,
+    },
+    {
+      id: 'gen-1-2',
+      versionId: '1',
+      bookId: '1-Gen',
+      chapterId: '1-Gen-1',
+      verseNumber: 2,
+      text: 'And the earth was without form, and void; and darkness was upon the face of the deep.',
+      book: 'Genesis',
+      chapter: 1,
+    },
+  ]
+
+  const lowerQuery = query.toLowerCase()
+  return sampleResults.filter(v => v.text.toLowerCase().includes(lowerQuery))
 }

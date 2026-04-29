@@ -1,0 +1,1480 @@
+{
+  "versions": [
+    {
+      "id": "1",
+      "name": "King James Version",
+      "abbreviation": "KJV",
+      "languageCode": "en",
+      "type": "historical",
+      "yearPublished": 1611,
+      "copyright": "Public Domain",
+      "source": "public-domain"
+    },
+    {
+      "id": "2",
+      "name": "New King James Version",
+      "abbreviation": "NKJV",
+      "languageCode": "en",
+      "type": "formal",
+      "yearPublished": 1982,
+      "copyright": "Copyright © 1982 by Thomas Nelson",
+      "source": "thomas-nelson"
+    },
+    {
+      "id": "3",
+      "name": "New International Version",
+      "abbreviation": "NIV",
+      "languageCode": "en",
+      "type": "balanced",
+      "yearPublished": 1978,
+      "copyright": "Copyright © 1973, 1978, 1984, 2011 by Biblica",
+      "source": "biblica"
+    },
+    {
+      "id": "4",
+      "name": "English Standard Version",
+      "abbreviation": "ESV",
+      "languageCode": "en",
+      "type": "formal",
+      "yearPublished": 2001,
+      "copyright": "Copyright © 2001 by Crossway Bibles",
+      "source": "crossway"
+    },
+    {
+      "id": "5",
+      "name": "New American Standard Bible",
+      "abbreviation": "NASB",
+      "languageCode": "en",
+      "type": "literal",
+      "yearPublished": 1971,
+      "copyright": "Copyright © 1960, 1962, 1963, 1968, 1971 by The Lockman Foundation",
+      "source": "lockman"
+    },
+    {
+      "id": "6",
+      "name": "Christian Standard Bible",
+      "abbreviation": "CSB",
+      "languageCode": "en",
+      "type": "balanced",
+      "yearPublished": 2017,
+      "copyright": "Copyright © 2017 by Holman Bible Publishers",
+      "source": "holman"
+    },
+    {
+      "id": "7",
+      "name": "The Message",
+      "abbreviation": "MSG",
+      "languageCode": "en",
+      "type": "paraphrase",
+      "yearPublished": 2002,
+      "copyright": "Copyright © 1993, 1994, 1995, 1996, 2000, 2001, 2002 by Eugene H. Peterson",
+      "source": "navpress"
+    },
+    {
+      "id": "8",
+      "name": "World English Bible",
+      "abbreviation": "WEB",
+      "languageCode": "en",
+      "type": "public-domain",
+      "yearPublished": 2020,
+      "copyright": "Public Domain",
+      "source": "ebible"
+    }
+  ],
+  "books": [
+    {
+      "id": "1-Gen",
+      "versionId": "1",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Exo",
+      "versionId": "1",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Lev",
+      "versionId": "1",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Num",
+      "versionId": "1",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Deu",
+      "versionId": "1",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Jos",
+      "versionId": "1",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Jud",
+      "versionId": "1",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "1-1Sa",
+      "versionId": "1",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "1-2Sa",
+      "versionId": "1",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Mat",
+      "versionId": "1",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Mar",
+      "versionId": "1",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Luk",
+      "versionId": "1",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Joh",
+      "versionId": "1",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "1-Tob",
+      "versionId": "1",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "1-Jud",
+      "versionId": "1",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "2-Gen",
+      "versionId": "2",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Exo",
+      "versionId": "2",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Lev",
+      "versionId": "2",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Num",
+      "versionId": "2",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Deu",
+      "versionId": "2",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Jos",
+      "versionId": "2",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Jud",
+      "versionId": "2",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "2-1Sa",
+      "versionId": "2",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "2-2Sa",
+      "versionId": "2",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Mat",
+      "versionId": "2",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Mar",
+      "versionId": "2",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Luk",
+      "versionId": "2",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Joh",
+      "versionId": "2",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "2-Tob",
+      "versionId": "2",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "2-Jud",
+      "versionId": "2",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "3-Gen",
+      "versionId": "3",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Exo",
+      "versionId": "3",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Lev",
+      "versionId": "3",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Num",
+      "versionId": "3",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Deu",
+      "versionId": "3",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Jos",
+      "versionId": "3",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Jud",
+      "versionId": "3",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "3-1Sa",
+      "versionId": "3",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "3-2Sa",
+      "versionId": "3",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Mat",
+      "versionId": "3",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Mar",
+      "versionId": "3",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Luk",
+      "versionId": "3",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Joh",
+      "versionId": "3",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "3-Tob",
+      "versionId": "3",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "3-Jud",
+      "versionId": "3",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "4-Gen",
+      "versionId": "4",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Exo",
+      "versionId": "4",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Lev",
+      "versionId": "4",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Num",
+      "versionId": "4",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Deu",
+      "versionId": "4",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Jos",
+      "versionId": "4",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Jud",
+      "versionId": "4",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "4-1Sa",
+      "versionId": "4",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "4-2Sa",
+      "versionId": "4",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Mat",
+      "versionId": "4",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Mar",
+      "versionId": "4",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Luk",
+      "versionId": "4",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Joh",
+      "versionId": "4",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "4-Tob",
+      "versionId": "4",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "4-Jud",
+      "versionId": "4",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "5-Gen",
+      "versionId": "5",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Exo",
+      "versionId": "5",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Lev",
+      "versionId": "5",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Num",
+      "versionId": "5",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Deu",
+      "versionId": "5",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Jos",
+      "versionId": "5",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Jud",
+      "versionId": "5",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "5-1Sa",
+      "versionId": "5",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "5-2Sa",
+      "versionId": "5",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Mat",
+      "versionId": "5",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Mar",
+      "versionId": "5",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Luk",
+      "versionId": "5",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Joh",
+      "versionId": "5",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "5-Tob",
+      "versionId": "5",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "5-Jud",
+      "versionId": "5",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "6-Gen",
+      "versionId": "6",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Exo",
+      "versionId": "6",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Lev",
+      "versionId": "6",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Num",
+      "versionId": "6",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Deu",
+      "versionId": "6",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Jos",
+      "versionId": "6",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Jud",
+      "versionId": "6",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "6-1Sa",
+      "versionId": "6",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "6-2Sa",
+      "versionId": "6",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Mat",
+      "versionId": "6",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Mar",
+      "versionId": "6",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Luk",
+      "versionId": "6",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Joh",
+      "versionId": "6",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "6-Tob",
+      "versionId": "6",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "6-Jud",
+      "versionId": "6",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "7-Gen",
+      "versionId": "7",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Exo",
+      "versionId": "7",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Lev",
+      "versionId": "7",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Num",
+      "versionId": "7",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Deu",
+      "versionId": "7",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Jos",
+      "versionId": "7",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Jud",
+      "versionId": "7",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "7-1Sa",
+      "versionId": "7",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "7-2Sa",
+      "versionId": "7",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Mat",
+      "versionId": "7",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Mar",
+      "versionId": "7",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Luk",
+      "versionId": "7",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Joh",
+      "versionId": "7",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "7-Tob",
+      "versionId": "7",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "7-Jud",
+      "versionId": "7",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    },
+    {
+      "id": "8-Gen",
+      "versionId": "8",
+      "name": "Genesis",
+      "abbreviation": "Gen",
+      "testament": "OT",
+      "bookNumber": 1,
+      "chapters": 50,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Exo",
+      "versionId": "8",
+      "name": "Exodus",
+      "abbreviation": "Exo",
+      "testament": "OT",
+      "bookNumber": 2,
+      "chapters": 40,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Lev",
+      "versionId": "8",
+      "name": "Leviticus",
+      "abbreviation": "Lev",
+      "testament": "OT",
+      "bookNumber": 3,
+      "chapters": 27,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Num",
+      "versionId": "8",
+      "name": "Numbers",
+      "abbreviation": "Num",
+      "testament": "OT",
+      "bookNumber": 4,
+      "chapters": 36,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Deu",
+      "versionId": "8",
+      "name": "Deuteronomy",
+      "abbreviation": "Deu",
+      "testament": "OT",
+      "bookNumber": 5,
+      "chapters": 34,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Jos",
+      "versionId": "8",
+      "name": "Joshua",
+      "abbreviation": "Jos",
+      "testament": "OT",
+      "bookNumber": 6,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Jud",
+      "versionId": "8",
+      "name": "Judges",
+      "abbreviation": "Jud",
+      "testament": "OT",
+      "bookNumber": 7,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "8-1Sa",
+      "versionId": "8",
+      "name": "1 Samuel",
+      "abbreviation": "1Sa",
+      "testament": "OT",
+      "bookNumber": 8,
+      "chapters": 31,
+      "isCanonical": true
+    },
+    {
+      "id": "8-2Sa",
+      "versionId": "8",
+      "name": "2 Samuel",
+      "abbreviation": "2Sa",
+      "testament": "OT",
+      "bookNumber": 9,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Mat",
+      "versionId": "8",
+      "name": "Matthew",
+      "abbreviation": "Mat",
+      "testament": "NT",
+      "bookNumber": 40,
+      "chapters": 28,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Mar",
+      "versionId": "8",
+      "name": "Mark",
+      "abbreviation": "Mar",
+      "testament": "NT",
+      "bookNumber": 41,
+      "chapters": 16,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Luk",
+      "versionId": "8",
+      "name": "Luke",
+      "abbreviation": "Luk",
+      "testament": "NT",
+      "bookNumber": 42,
+      "chapters": 24,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Joh",
+      "versionId": "8",
+      "name": "John",
+      "abbreviation": "Joh",
+      "testament": "NT",
+      "bookNumber": 43,
+      "chapters": 21,
+      "isCanonical": true
+    },
+    {
+      "id": "8-Tob",
+      "versionId": "8",
+      "name": "Tobit",
+      "abbreviation": "Tob",
+      "testament": "Apocrypha",
+      "bookNumber": 200,
+      "chapters": 14,
+      "isCanonical": false
+    },
+    {
+      "id": "8-Jud",
+      "versionId": "8",
+      "name": "Judith",
+      "abbreviation": "Jud",
+      "testament": "Apocrypha",
+      "bookNumber": 201,
+      "chapters": 16,
+      "isCanonical": false
+    }
+  ],
+  "chapters": [],
+  "verses": [
+    {
+      "id": "1-Gen-1-1",
+      "versionId": "1",
+      "bookId": "1-Gen",
+      "chapterId": "1-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heaven and the earth."
+    },
+    {
+      "id": "1-Gen-1-2",
+      "versionId": "1",
+      "bookId": "1-Gen",
+      "chapterId": "1-Gen-1",
+      "verseNumber": 2,
+      "text": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters."
+    },
+    {
+      "id": "2-Gen-1-1",
+      "versionId": "2",
+      "bookId": "2-Gen",
+      "chapterId": "2-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "2-Gen-1-2",
+      "versionId": "2",
+      "bookId": "2-Gen",
+      "chapterId": "2-Gen-1",
+      "verseNumber": 2,
+      "text": "The earth was without form, and void; and darkness was on the face of the deep. And the Spirit of God was hovering over the face of the waters."
+    },
+    {
+      "id": "3-Gen-1-1",
+      "versionId": "3",
+      "bookId": "3-Gen",
+      "chapterId": "3-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "3-Gen-1-2",
+      "versionId": "3",
+      "bookId": "3-Gen",
+      "chapterId": "3-Gen-1",
+      "verseNumber": 2,
+      "text": "Now the earth was formless and empty, darkness was over the surface of the deep, and the Spirit of God was hovering over the waters."
+    },
+    {
+      "id": "4-Gen-1-1",
+      "versionId": "4",
+      "bookId": "4-Gen",
+      "chapterId": "4-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning, God created the heavens and the earth."
+    },
+    {
+      "id": "4-Gen-1-2",
+      "versionId": "4",
+      "bookId": "4-Gen",
+      "chapterId": "4-Gen-1",
+      "verseNumber": 2,
+      "text": "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters."
+    },
+    {
+      "id": "5-Gen-1-1",
+      "versionId": "5",
+      "bookId": "5-Gen",
+      "chapterId": "5-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "5-Gen-1-2",
+      "versionId": "5",
+      "bookId": "5-Gen",
+      "chapterId": "5-Gen-1",
+      "verseNumber": 2,
+      "text": "And the earth was formless and void, and darkness was over the surface of the deep, and the Spirit of God was moving over the surface of the waters."
+    },
+    {
+      "id": "6-Gen-1-1",
+      "versionId": "6",
+      "bookId": "6-Gen",
+      "chapterId": "6-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "6-Gen-1-2",
+      "versionId": "6",
+      "bookId": "6-Gen",
+      "chapterId": "6-Gen-1",
+      "verseNumber": 2,
+      "text": "Now the earth was formless and empty, darkness covered the surface of the watery depths, and the Spirit of God was hovering over the surface of the waters."
+    },
+    {
+      "id": "7-Gen-1-1",
+      "versionId": "7",
+      "bookId": "7-Gen",
+      "chapterId": "7-Gen-1",
+      "verseNumber": 1,
+      "text": "First this: God created the Heavens and Earth—all you see, all you don't see."
+    },
+    {
+      "id": "7-Gen-1-2",
+      "versionId": "7",
+      "bookId": "7-Gen",
+      "chapterId": "7-Gen-1",
+      "verseNumber": 2,
+      "text": "Earth was a soup of nothingness, a bottomless emptiness, an inky blackness. God's Spirit brooded like a bird above the watery abyss."
+    },
+    {
+      "id": "8-Gen-1-1",
+      "versionId": "8",
+      "bookId": "8-Gen",
+      "chapterId": "8-Gen-1",
+      "verseNumber": 1,
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "8-Gen-1-2",
+      "versionId": "8",
+      "bookId": "8-Gen",
+      "chapterId": "8-Gen-1",
+      "verseNumber": 2,
+      "text": "The earth was formless and empty. Darkness was on the surface of the deep. God's Spirit was hovering over the surface of the waters."
+    }
+  ],
+  "interpretations": [],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español"
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français"
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch"
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português"
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "nativeName": "中文"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية"
+    },
+    {
+      "code": "el",
+      "name": "Greek",
+      "nativeName": "Ελληνικά"
+    },
+    {
+      "code": "he",
+      "name": "Hebrew",
+      "nativeName": "עברית"
+    },
+    {
+      "code": "la",
+      "name": "Latin",
+      "nativeName": "Latinum"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2026-04-29T20:43:57.331Z",
+    "dataSource": "none",
+    "totalVerses": 0
+  }
+}
