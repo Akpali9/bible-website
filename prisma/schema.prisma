@@ -1,0 +1,113 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Language {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  nativeName String
+
+  bibleVersions BibleVersion[]
+
+  @@index([code])
+}
+
+model BibleVersion {
+  id             String   @id @default(cuid())
+  name           String
+  abbreviation   String   @unique
+  languageCode   String
+  language       Language @relation(fields: [languageCode], references: [code])
+  type           String   @default("canonical") // canonical, apocrypha, historical
+  yearPublished  Int?
+  description    String?
+
+  books      BibleBook[]
+  chapters   Chapter[]
+  verses     Verse[]
+  interpretations Interpretation[]
+
+  @@index([languageCode])
+  @@index([type])
+}
+
+model BibleBook {
+  id          String   @id @default(cuid())
+  name        String
+  abbreviation String
+  bookNumber  Int
+  testament   String   // OT, NT, Apocrypha
+  isCanonical Boolean  @default(true)
+  
+  versionId   String
+  version     BibleVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+
+  chapters    Chapter[]
+  verses      Verse[]
+
+  @@unique([versionId, bookNumber])
+  @@index([versionId])
+  @@index([bookNumber])
+}
+
+model Chapter {
+  id            String   @id @default(cuid())
+  chapterNumber Int
+  
+  bookId        String
+  book          BibleBook @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  
+  versionId     String
+  version       BibleVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+
+  verses        Verse[]
+
+  @@unique([bookId, chapterNumber])
+  @@index([bookId])
+  @@index([versionId])
+}
+
+model Verse {
+  id           String   @id @default(cuid())
+  verseNumber  Int
+  text         String   @default("")
+
+  chapterId    String
+  chapter      Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  
+  bookId       String
+  book         BibleBook @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  
+  versionId    String
+  version      BibleVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+
+  interpretations Interpretation[]
+
+  @@unique([versionId, bookId, chapterId, verseNumber])
+  @@index([chapterId])
+  @@index([bookId])
+  @@index([versionId])
+}
+
+model Interpretation {
+  id              String   @id @default(cuid())
+  commentarySource String   // "Matthew Henry", "Albert Barnes", etc.
+  text            String
+  scholar         String?
+  createdAt       DateTime @default(now())
+  
+  verseId         String
+  verse           Verse    @relation(fields: [verseId], references: [id], onDelete: Cascade)
+  
+  versionId       String
+  version         BibleVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+
+  @@index([verseId])
+  @@index([versionId])
+}
