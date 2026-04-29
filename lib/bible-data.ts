@@ -1,12 +1,12 @@
 export const bibleVersions = [
-  { id: '1', name: 'King James Version', abbreviation: 'KJV', languageCode: 'en' },
-  { id: '2', name: 'New King James Version', abbreviation: 'NKJV', languageCode: 'en' },
-  { id: '3', name: 'New International Version', abbreviation: 'NIV', languageCode: 'en' },
-  { id: '4', name: 'English Standard Version', abbreviation: 'ESV', languageCode: 'en' },
-  { id: '5', name: 'New American Standard Bible', abbreviation: 'NASB', languageCode: 'en' },
-  { id: '6', name: 'Christian Standard Bible', abbreviation: 'CSB', languageCode: 'en' },
-  { id: '7', name: 'The Message', abbreviation: 'MSG', languageCode: 'en' },
-  { id: '8', name: 'New Living Translation', abbreviation: 'NLT', languageCode: 'en' },
+  { id: '1', name: 'King James Version', abbreviation: 'KJV', languageCode: 'en', type: 'historical', yearPublished: 1611 },
+  { id: '2', name: 'New King James Version', abbreviation: 'NKJV', languageCode: 'en', type: 'formal', yearPublished: 1982 },
+  { id: '3', name: 'New International Version', abbreviation: 'NIV', languageCode: 'en', type: 'balanced', yearPublished: 1978 },
+  { id: '4', name: 'English Standard Version', abbreviation: 'ESV', languageCode: 'en', type: 'formal', yearPublished: 2001 },
+  { id: '5', name: 'New American Standard Bible', abbreviation: 'NASB', languageCode: 'en', type: 'literal', yearPublished: 1971 },
+  { id: '6', name: 'Christian Standard Bible', abbreviation: 'CSB', languageCode: 'en', type: 'balanced', yearPublished: 2017 },
+  { id: '7', name: 'The Message', abbreviation: 'MSG', languageCode: 'en', type: 'paraphrase', yearPublished: 2002 },
+  { id: '8', name: 'New Living Translation', abbreviation: 'NLT', languageCode: 'en', type: 'thought', yearPublished: 1996 },
 ]
 
 export const languages = [
@@ -17,23 +17,29 @@ export const languages = [
   { code: 'pt', name: 'Portuguese', nativeName: 'Português' },
 ]
 
-export const bibleBooks = [
+// Books array - replicated for all versions
+const baseBooks = [
   // Old Testament
-  { id: 'gen', name: 'Genesis', abbreviation: 'Gen', testament: 'OT', bookNumber: 1, isCanonical: true, versionId: '1' },
-  { id: 'exo', name: 'Exodus', abbreviation: 'Exo', testament: 'OT', bookNumber: 2, isCanonical: true, versionId: '1' },
-  { id: 'lev', name: 'Leviticus', abbreviation: 'Lev', testament: 'OT', bookNumber: 3, isCanonical: true, versionId: '1' },
-  { id: 'num', name: 'Numbers', abbreviation: 'Num', testament: 'OT', bookNumber: 4, isCanonical: true, versionId: '1' },
-  { id: 'deu', name: 'Deuteronomy', abbreviation: 'Deu', testament: 'OT', bookNumber: 5, isCanonical: true, versionId: '1' },
-  { id: 'jos', name: 'Joshua', abbreviation: 'Jos', testament: 'OT', bookNumber: 6, isCanonical: true, versionId: '1' },
+  { id: 'gen', name: 'Genesis', abbreviation: 'Gen', testament: 'OT', bookNumber: 1, isCanonical: true },
+  { id: 'exo', name: 'Exodus', abbreviation: 'Exo', testament: 'OT', bookNumber: 2, isCanonical: true },
+  { id: 'lev', name: 'Leviticus', abbreviation: 'Lev', testament: 'OT', bookNumber: 3, isCanonical: true },
+  { id: 'num', name: 'Numbers', abbreviation: 'Num', testament: 'OT', bookNumber: 4, isCanonical: true },
+  { id: 'deu', name: 'Deuteronomy', abbreviation: 'Deu', testament: 'OT', bookNumber: 5, isCanonical: true },
+  { id: 'jos', name: 'Joshua', abbreviation: 'Jos', testament: 'OT', bookNumber: 6, isCanonical: true },
   // New Testament
-  { id: 'mat', name: 'Matthew', abbreviation: 'Mat', testament: 'NT', bookNumber: 40, isCanonical: true, versionId: '1' },
-  { id: 'mar', name: 'Mark', abbreviation: 'Mar', testament: 'NT', bookNumber: 41, isCanonical: true, versionId: '1' },
-  { id: 'luk', name: 'Luke', abbreviation: 'Luk', testament: 'NT', bookNumber: 42, isCanonical: true, versionId: '1' },
-  { id: 'joh', name: 'John', abbreviation: 'Joh', testament: 'NT', bookNumber: 43, isCanonical: true, versionId: '1' },
+  { id: 'mat', name: 'Matthew', abbreviation: 'Mat', testament: 'NT', bookNumber: 40, isCanonical: true },
+  { id: 'mar', name: 'Mark', abbreviation: 'Mar', testament: 'NT', bookNumber: 41, isCanonical: true },
+  { id: 'luk', name: 'Luke', abbreviation: 'Luk', testament: 'NT', bookNumber: 42, isCanonical: true },
+  { id: 'joh', name: 'John', abbreviation: 'Joh', testament: 'NT', bookNumber: 43, isCanonical: true },
   // Apocrypha
-  { id: 'tob', name: 'Tobit', abbreviation: 'Tob', testament: 'Apocrypha', bookNumber: 200, isCanonical: false, versionId: '1' },
-  { id: 'jud', name: 'Judith', abbreviation: 'Jud', testament: 'Apocrypha', bookNumber: 201, isCanonical: false, versionId: '1' },
+  { id: 'tob', name: 'Tobit', abbreviation: 'Tob', testament: 'Apocrypha', bookNumber: 200, isCanonical: false },
+  { id: 'jud', name: 'Judith', abbreviation: 'Jud', testament: 'Apocrypha', bookNumber: 201, isCanonical: false },
 ]
+
+// Create books for each version
+export const bibleBooks = bibleVersions.flatMap(version =>
+  baseBooks.map(book => ({ ...book, versionId: version.id }))
+)
 
 export const bibleChapters: Record<string, Array<{ id: string; bookId: string; chapterNumber: number; versionId: string }>> = {
   'gen': [
