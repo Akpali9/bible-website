@@ -1,5 +1,6 @@
 import { PrismaClient } from '@prisma/client'
 
+
 const prisma = new PrismaClient()
 
 // Sample verses from World English Bible (public domain) - Genesis chapter 1
