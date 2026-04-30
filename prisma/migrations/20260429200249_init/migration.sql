@@ -6,6 +6,7 @@ CREATE TABLE "Language" (
     "nativeName" TEXT NOT NULL
 );
 
+
 -- CreateTable
 CREATE TABLE "BibleVersion" (
     "id" TEXT NOT NULL PRIMARY KEY,
