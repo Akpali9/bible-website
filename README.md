@@ -319,6 +319,7 @@ NODE_ENV=production
 - Mobile app (React Native)
 - Advanced search with filters
 - Social features (sharing, discussions)
+- 
 
 ## License
 This project uses public domain Bible texts and open-source libraries. Ensure proper attribution for all Bible versions and commentaries.
