@@ -18,7 +18,6 @@ The dev server is already running at `http://localhost:3000`
 
 ### To restart the dev server:
 ```bash
-cd /vercel/share/v0-project
 DATABASE_URL="file:./prisma/dev.db" pnpm dev
 ```
 
@@ -52,7 +51,7 @@ DATABASE_URL="file:./prisma/dev.db" pnpm dev
 
 ### Database (SQLite)
 ```
-Database Location: /vercel/share/v0-project/prisma/dev.db
+Database Location: /prisma/dev.db
 
 Tables:
 - Languages (11 languages)
@@ -162,16 +161,6 @@ DATABASE_URL="file:./prisma/dev.db" npx prisma migrate reset
 4. **Pagination**: Implement pagination for large result sets
 5. **Compression**: Enable gzip compression on API responses
 
-## Deployment
-
-### To Vercel
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-```
 
 ### Environment Variables Needed
 ```
